@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or the data, please cite the article."
+title: "zeroshot-marine-debris"
+authors:
+  - family-names: Raisi
+    given-names: Zobeir
+    orcid: "https://orcid.org/0000-0002-1591-4492"
+license: MIT
+repository-code: "https://github.com/zobeirraisi/zeroshot-marine-debris"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23533543
+    description: "Data, detections and code (Zenodo)"
+preferred-citation:
+  type: article
+  title: "Open-vocabulary detection of floating marine debris in video: a held-out benchmark and practical guide"
+  authors:
+    - family-names: Raisi
+      given-names: Zobeir
+      orcid: "https://orcid.org/0000-0002-1591-4492"
+  journal: Array
+  year: 2026
+  doi: 10.1016/j.array.2026.101538
