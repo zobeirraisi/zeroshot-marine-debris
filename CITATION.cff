@@ -19,5 +19,7 @@ preferred-citation:
       given-names: Zobeir
       orcid: "https://orcid.org/0000-0002-1591-4492"
   journal: Array
-  year: 2026
+  volume: 33
+  start: 101538
+  year: 2027
   doi: 10.1016/j.array.2026.101538

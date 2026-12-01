@@ -1,7 +1,7 @@
 # Zero-shot detection of floating marine debris in video
 
 Code for **Open-vocabulary detection of floating marine debris in video: a held-out benchmark and practical guide**
-(Z. Raisi, *Array*, 2026).
+(Z. Raisi, *Array* 33, 101538, 2027).
 
 [Paper](https://doi.org/10.1016/j.array.2026.101538) ·
 [Data and detections (Zenodo)](https://doi.org/10.5281/zenodo.23533543)
@@ -90,7 +90,9 @@ Running the detectors themselves: `scripts/benchmarks/run_zeroshot.py` (needs th
   title   = {Open-vocabulary detection of floating marine debris in video: a held-out benchmark and practical guide},
   author  = {Raisi, Zobeir},
   journal = {Array},
-  year    = {2026},
+  volume  = {33},
+  pages   = {101538},
+  year    = {2027},
   doi     = {10.1016/j.array.2026.101538}
 }
 ```
